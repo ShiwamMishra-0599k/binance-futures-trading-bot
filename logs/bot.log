@@ -1,0 +1,26 @@
+2026-05-02 01:52:04 | ERROR   | trading_bot | Validation failed: price is required
+2026-05-02 01:52:05 | ERROR   | trading_bot | Validation failed: stop_price is required
+2026-05-02 02:02:45 | INFO    | trading_bot | Initialized Binance Futures Testnet client
+2026-05-02 02:02:45 | INFO    | trading_bot | REQUEST futures_symbol_ticker symbol=BTCUSDT
+2026-05-02 02:02:45 | INFO    | trading_bot | RESPONSE futures_symbol_ticker data={'symbol': 'BTCUSDT', 'price': '78117.90', 'time': 1777667562268}
+2026-05-02 02:02:53 | INFO    | trading_bot | Initialized Binance Futures Testnet client
+2026-05-02 02:02:53 | INFO    | trading_bot | REQUEST futures_create_order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': '0.002', 'type': 'MARKET'}
+2026-05-02 02:02:53 | INFO    | trading_bot | RESPONSE futures_create_order response={'orderId': 13097566913, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'sDQ7uOi2F73V4W98PhO8dZ', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0020', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777667573362}
+2026-05-02 02:02:57 | INFO    | trading_bot | Initialized Binance Futures Testnet client
+2026-05-02 02:02:57 | INFO    | trading_bot | REQUEST futures_create_order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': '0.002', 'type': 'LIMIT', 'price': '70000', 'timeInForce': 'GTC'}
+2026-05-02 02:02:58 | INFO    | trading_bot | RESPONSE futures_create_order response={'orderId': 13097567070, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'PuHO5slK5VAtkTaOHHYLV7', 'price': '70000.00', 'avgPrice': '0.00', 'origQty': '0.0020', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777667577979}
+2026-05-02 02:03:03 | INFO    | trading_bot | Initialized Binance Futures Testnet client
+2026-05-02 02:03:03 | INFO    | trading_bot | REQUEST futures_create_order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': '0.002', 'type': 'STOP', 'price': '80000', 'stopPrice': '79500', 'timeInForce': 'GTC'}
+2026-05-02 02:03:03 | ERROR   | trading_bot | API ERROR code=-4120 message=Order type not supported for this endpoint. Please use the Algo Order API endpoints instead. params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': '0.002', 'type': 'STOP', 'price': '80000', 'stopPrice': '79500', 'timeInForce': 'GTC'}
+2026-05-02 02:04:53 | INFO    | trading_bot | Initialized Binance Futures Testnet client
+2026-05-02 02:04:53 | INFO    | trading_bot | REQUEST futures_create_order params={'symbol': 'ETHUSDT', 'side': 'BUY', 'quantity': '0.01', 'type': 'LIMIT', 'price': '2500', 'timeInForce': 'GTC'}
+2026-05-02 02:04:54 | ERROR   | trading_bot | API ERROR code=-4016 message=Limit price can't be higher than 2412.51. params={'symbol': 'ETHUSDT', 'side': 'BUY', 'quantity': '0.01', 'type': 'LIMIT', 'price': '2500', 'timeInForce': 'GTC'}
+2026-05-02 02:05:02 | INFO    | trading_bot | Initialized Binance Futures Testnet client
+2026-05-02 02:05:02 | INFO    | trading_bot | REQUEST futures_create_order params={'symbol': 'ETHUSDT', 'side': 'BUY', 'quantity': '0.01', 'type': 'LIMIT', 'price': '2200', 'timeInForce': 'GTC'}
+2026-05-02 02:05:02 | INFO    | trading_bot | RESPONSE futures_create_order response={'orderId': 8677204491, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'lP6Cnw3TSNvWlFcwfh4jjO', 'price': '2200.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777667702385}
+2026-05-02 02:07:47 | INFO    | trading_bot | Initialized Binance Futures Testnet client
+2026-05-02 02:07:47 | INFO    | trading_bot | REQUEST futures_symbol_ticker symbol=BTCUSDT
+2026-05-02 02:07:48 | INFO    | trading_bot | RESPONSE futures_symbol_ticker data={'symbol': 'BTCUSDT', 'price': '78117.90', 'time': 1777667858569}
+2026-05-02 02:10:45 | INFO    | trading_bot | Initialized Binance Futures Testnet client
+2026-05-02 02:10:45 | INFO    | trading_bot | REQUEST futures_symbol_ticker symbol=BTCUSDT
+2026-05-02 02:10:46 | INFO    | trading_bot | RESPONSE futures_symbol_ticker data={'symbol': 'BTCUSDT', 'price': '78035.90', 'time': 1777668043021}
